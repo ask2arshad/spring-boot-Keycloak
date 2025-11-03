@@ -1,5 +1,3 @@
-Perfect 👍 — here’s a complete and professional **`README.md`** you can drop into your Spring Boot School ERP project root (`/Users/arshad/Documents/edtech/edversify/README.md`).
-
 It includes:
 ✅ Project overview
 ✅ Tech stack
@@ -11,7 +9,6 @@ It includes:
 ---
 
 ```markdown
-# 🏫 Edversify — School & College ERP Backend
 
 A **Spring Boot 3.5.7**-based ERP backend for schools and colleges — designed for scalability, data security, and clean modular architecture.
 
